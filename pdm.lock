@@ -5,7 +5,7 @@
 groups = ["default", "checkstyle", "formatting", "release", "static-code-analysis", "test"]
 strategy = ["inherit_metadata"]
 lock_version = "4.6.0"
-content_hash = "sha256:251b4f0462be11d74e971bd7e1f1ea52fa1b500d0a7bb842fde905036d713131"
+content_hash = "sha256:9ca86c52b9c657be2ab88b08ccbee440c8a9f484a8043013193cddae652722b4"
 
 [[metadata.targets]]
 requires_python = ">=3.11"
@@ -731,13 +731,13 @@ files = [
 
 [[package]]
 name = "filelock"
-version = "4.3.3"
+version = "4.4.2"
 requires_python = ">=3.11"
 summary = "A platform independent file lock."
 groups = ["default", "release", "test"]
 files = [
-    {file = "filelock-4.3.3-py3-none-any.whl", hash = "sha256:a03c1dac54ffe24bd0e8478b37aa19d8f89186a9ccc90e2acac88ad809deb3b3"},
-    {file = "filelock-4.3.3.tar.gz", hash = "sha256:91d2427a74e2a5e78a1c94fc348dc8803b5f3f64dc5d6e6bab10bad29278650f"},
+    {file = "filelock-4.4.2-py3-none-any.whl", hash = "sha256:6387bd4d45630542a034e393a66e014c9b65a31c5f384b8bdbe383084d9ff55d"},
+    {file = "filelock-4.4.2.tar.gz", hash = "sha256:e7b6e583ddc6ed5c6989122d4d01ce7b3f7a7fbcf1399397cb6a35b0bec849ce"},
 ]
 
 [[package]]
@@ -1591,13 +1591,13 @@ files = [
 
 [[package]]
 name = "platformdirs"
-version = "4.14.9"
+version = "4.14.10"
 requires_python = ">=3.11"
 summary = "A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`."
 groups = ["default", "checkstyle", "formatting", "release", "test"]
 files = [
-    {file = "platformdirs-4.14.9-py3-none-any.whl", hash = "sha256:d0d3a23e7ff282cfa94b77f5a22b81030dcb68ba0430f90c74f4bd8d090782ea"},
-    {file = "platformdirs-4.14.9.tar.gz", hash = "sha256:c6b188e03ffd4dfe1bf8c4bcb47cd94711af244a9852dbff60297bd753684d5d"},
+    {file = "platformdirs-4.14.10-py3-none-any.whl", hash = "sha256:07e98f10d92bf06a67da3ed7c0ddaf972b44d2325294e42e63bf7ac56eb98207"},
+    {file = "platformdirs-4.14.10.tar.gz", hash = "sha256:4c3da89ceb5c706064290a7c1e38bda618f8efeeecb10b738312a35ed6d9e2f0"},
 ]
 
 [[package]]
@@ -1705,7 +1705,7 @@ files = [
 
 [[package]]
 name = "pyproject-api"
-version = "1.12.6"
+version = "1.13.0"
 requires_python = ">=3.11"
 summary = "API to interact with the python pyproject.toml based projects"
 groups = ["test"]
@@ -1713,8 +1713,8 @@ dependencies = [
     "packaging>=26.3",
 ]
 files = [
-    {file = "pyproject_api-1.12.6-py3-none-any.whl", hash = "sha256:499d27d6ccc486c2f116b35322bbd4993f35f7b216a0b8fe718ac5ff2ce99d73"},
-    {file = "pyproject_api-1.12.6.tar.gz", hash = "sha256:422f037b711cebc650241102a83496aeee6eba088597ce84b58b473760740ad7"},
+    {file = "pyproject_api-1.13.0-py3-none-any.whl", hash = "sha256:4d3624f467f5cc0fd00b1c9d69505ca2c95c947b9e717db7a6170ad6ba81442a"},
+    {file = "pyproject_api-1.13.0.tar.gz", hash = "sha256:8e6b10ef8cd3282528e72a43174b28058e5a2e518021590e8efd37c14880c5e4"},
 ]
 
 [[package]]
@@ -1794,7 +1794,7 @@ files = [
 
 [[package]]
 name = "python-discovery"
-version = "1.9.10"
+version = "1.9.11"
 requires_python = ">=3.9"
 summary = "Python interpreter discovery"
 groups = ["default", "test"]
@@ -1802,8 +1802,8 @@ dependencies = [
     "filelock>=3.16.1",
 ]
 files = [
-    {file = "python_discovery-1.9.10-py3-none-any.whl", hash = "sha256:c58a4bdba347a890db32a2d715025aa7445436dddd117614f1199de00a3d04b9"},
-    {file = "python_discovery-1.9.10.tar.gz", hash = "sha256:048422aae4cada8777488c9925f653e6831130016fa0809d6e07fa2c87df5dd1"},
+    {file = "python_discovery-1.9.11-py3-none-any.whl", hash = "sha256:d6807cc4100f1479bf06e0758bccd07e51781da9562cae90ab24252516f0fc66"},
+    {file = "python_discovery-1.9.11.tar.gz", hash = "sha256:08c3b3f48ddd712f537bd7b85998529fadcc258102aaa859f2f9fcc8ee3d479e"},
 ]
 
 [[package]]
@@ -2262,7 +2262,7 @@ files = [
 
 [[package]]
 name = "tox"
-version = "4.67.21"
+version = "4.68.3"
 requires_python = ">=3.11"
 summary = "tox is a generic virtualenv management and test command line tool"
 groups = ["test"]
@@ -2273,15 +2273,15 @@ dependencies = [
     "packaging>=26",
     "platformdirs>=4.9.4",
     "pluggy>=1.6",
-    "pyproject-api>=1.10",
+    "pyproject-api>=1.12",
     "python-discovery>=1.9",
     "tomli-w>=1.2",
     "typing-extensions>=4.15; python_version < \"3.13\"",
     "virtualenv>=21.1",
 ]
 files = [
-    {file = "tox-4.67.21-py3-none-any.whl", hash = "sha256:23d38d6fdf3e63101e990d7ab96ce7dfe2b553bd49a9f1d842c06f0e96f5ca81"},
-    {file = "tox-4.67.21.tar.gz", hash = "sha256:4ba07e0fba341e3b16740fd227282bbb7098b856eafab6ee2d20140cff4d77c0"},
+    {file = "tox-4.68.3-py3-none-any.whl", hash = "sha256:24fa1118893967a80b54b6763f82de4c0447b80388eb80520d6f525d4f7518da"},
+    {file = "tox-4.68.3.tar.gz", hash = "sha256:b0fef7470a903aca0d09200676d05b326634ae2c00ee5f116499bfe195fc873c"},
 ]
 
 [[package]]
@@ -2349,7 +2349,7 @@ files = [
 
 [[package]]
 name = "virtualenv"
-version = "21.16.0"
+version = "21.17.2"
 requires_python = ">=3.10"
 summary = "Virtual Python Environment builder"
 groups = ["default", "test"]
@@ -2362,8 +2362,8 @@ dependencies = [
     "typing-extensions>=4.16; python_version < \"3.11\"",
 ]
 files = [
-    {file = "virtualenv-21.16.0-py3-none-any.whl", hash = "sha256:99bff8fa0105f9a18ce53d2e5e64c9c5a9014c085df3789634f794e347677623"},
-    {file = "virtualenv-21.16.0.tar.gz", hash = "sha256:7a8d8b57159e6db1079a22a0e18fde320ff542a007dabe14737eb9e3d3d232fc"},
+    {file = "virtualenv-21.17.2-py3-none-any.whl", hash = "sha256:46493914561ad7a720c18c34f0180718ce8ad6cec8b52919f4097380cb9af6bf"},
+    {file = "virtualenv-21.17.2.tar.gz", hash = "sha256:705728cafe7709f4bf40c59fe5d59d30e7c8defc546ae04a331b8a5222979c6b"},
 ]
 
 [[package]]
